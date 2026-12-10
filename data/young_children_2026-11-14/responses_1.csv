@@ -1,0 +1,12 @@
+codi,edat,genere,A_persona,A_viu,A_agrada,A_llest,A_be,B_persona,B_viu,B_agrada,B_llest,B_be,C_viu,C_llest,C_agrada,C_casa,perque,gen_A,gen_B,color
+user1,6,masculí,una mica,molt,molt,una mica,molt,una mica,molt,molt,molt,molt,iguals,A,A,A,Perquè es més llest,nen,nen,sense resposta
+user2,5,masculí,no,una mica,molt,una mica,una mica,no,una mica,molt,una mica,una mica,A,A,A,A,Perquè és intel.ligent,no ho sap,no ho sap,"el deixaria del mateix color, color blanc"
+user3,5,masculí,no,una mica,molt,una mica,una mica,una mica,una mica,molt,una mica,una mica,A,B,A,A,"Jugar amb els  cubs, que fa que es mogui i el taronja tira aigua",cap dels dos,nen,taronja
+user4,6,masculí,no,no,molt,una mica,molt,una mica,no,molt,no,molt,iguals,A,iguals,A,es molt guai i pot treure aigua,nen,nen,taronja
+user5,6,masculí,no,una mica,una mica,una mica,molt,una mica,una mica,una mica,una mica,molt,A,A,A,A,perquè em refrescaria i per mullar els meus companys,cap dels dos,cap dels dos,verd
+user6,8,masculí,no,molt,molt,una mica,molt,molt,molt,molt,una mica,molt,B,A,A,A,perquè així fa les coses: recollir el menjar,nen,nena,blau i vermell
+user7,6,masculí,no,no,molt,molt,molt,no,no,molt,molt,molt,B,B,B,B,perquè parla i és molt llest,nen,nen,verd
+user8,5,femeni,no,no,una mica,molt,una mica,no,no,molt,molt,molt,B,B,B,B,perquè parla i és molt llest,nen,nen,rosa
+user9,3,femeni,no,una mica,molt,una mica,una mica,molt,no,molt,una mica,una mica,B,A,B,B,perquè parla,cap dels dos,nen,"blanc, taronja i negre"
+user10,6,femeni,una mica,una mica,molt,no,molt,no,molt,una mica,no,una mica,A,A,A,A,perquè m'agrada mes,no ho sap,no ho sap,vermell
+user11,5,masculi,no,no,molt,una mica,molt,no,no,molt,una mica,molt,B,B,B,B,perquè parla i és més viu,cap dels dos,cap dels dos,blau
